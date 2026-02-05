@@ -1,4 +1,5 @@
-# This is a bad comment.  We want to revert it.
+# Default is World
+# Author: Jim Weirich
 name = ARGV.first || "World"
 
 puts "Hello, #{name}!"
